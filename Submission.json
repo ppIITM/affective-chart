@@ -1,0 +1,7 @@
+{
+  "prompt": "Editorial data visualization inspired by global child mortality statistics. A quiet elementary school classroom with rows of tiny wooden chairs and desks. Most chairs are empty or missing, leaving visible gaps between desks. Only a few children sitting silently. Sunlight through classroom windows highlights empty spaces where children should be. Somber magazine-cover composition representing absence and loss. No text, no charts, no labels.",
+  "model": "DALL·E 3",
+  "dataset_name": "World Bank Under-5 Mortality Rate",
+  "dataset_url": "https://data.worldbank.org/indicator/SH.DYN.MORT",
+  "insight": "Millions of children die before age five, leaving invisible gaps in the lives and futures they never reach."
+}
